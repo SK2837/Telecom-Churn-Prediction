@@ -1,0 +1,8 @@
+Telecom Churn Prediction/
+├── Customer-Churn (1).csv        # Raw dataset
+├── Churn Analysis - EDA (1).ipynb # EDA notebook
+├── ML_Model_Building.ipynb        # Model training
+├── ada_boost_churn_model.pkl      # Saved model
+├── streamlit_app.py               # Web app
+├── requirements (1).txt           # Dependencies
+└── Deployment (2).txt             # Deployment steps
