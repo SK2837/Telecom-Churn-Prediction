@@ -1,0 +1,5 @@
+Model: AdaBoost Classifier
+Dataset: Customer-Churn.csv
+Features: Tenure, Contract, Payment Method, Monthly Charges, etc.
+Target: Churn (Yes/No)
+Preprocessing: tenure binning, one-hot encoding, StandardScaler
